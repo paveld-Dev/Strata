@@ -1,0 +1,6 @@
+{
+  "name": "Strata — Built to Go Beyond",
+  "description": "An interactive architectural parkour journey showcasing Strata's digital engineering, strategy, and product craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
